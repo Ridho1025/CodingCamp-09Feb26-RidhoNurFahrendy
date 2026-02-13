@@ -1,0 +1,207 @@
+/* Reset Dasar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    padding: 10px;
+    background-color: #f4f4f4;
+}
+
+/* Navbar */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: black;
+    border: 1px solid #ccc;
+    padding: 5px 15px;
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+.nav-links li a:hover, .nav-links li a.active {
+    background-color: #ddd;
+}
+
+hr {
+    border: 1px solid #000;
+    margin: 10px 0;
+}
+
+/* Hero Section */
+.hero {
+    text-align: left;
+    padding: 20px;
+}
+
+.hero h1 {
+    font-size: 24px;
+    margin-bottom: 5px;
+}
+
+.banner-img img {
+    width: 100%;
+    height: 400px; /* Ukuran Banner */
+    object-fit: cover;
+    margin-top: 20px;
+    display: block;
+    border-radius: 8px;
+}
+
+/* Headquarter Section */
+.hq-section {
+    text-align: left;
+    padding: 20px;
+}
+
+.hq-container {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 20px;
+    text-align: center;
+}
+
+/* KODE LINGKARAN (DI LUAR MEDIA QUERY AGAR JALAN DI SEMUA LAYAR) */
+.circle {
+    width: 120px;
+    height: 120px;
+    border: 2px solid #333;
+    border-radius: 50%;
+    margin: 0 auto 10px;
+    overflow: hidden;    /* Memotong gambar agar jadi bulat */
+    background-color: #ddd;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.circle img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;   /* Agar gambar tidak gepeng */
+}
+
+/* Message Us Form */
+.message-section {
+    padding: 20px;
+}
+
+.form-container {
+    display: flex;
+    gap: 40px;
+    margin-top: 20px;
+}
+
+form {
+    flex: 1;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.form-group {
+    display: flex;
+    margin-bottom: 15px;
+    align-items: center;
+}
+
+.form-group label {
+    width: 150px;
+}
+
+.form-group input[type="text"],
+.form-group input[type="date"],
+.form-group textarea {
+    flex: 1;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 10px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+.submit-btn:hover {
+    background-color: #0056b3;
+}
+
+/* Result Box */
+.result-box {
+    flex: 1;
+    border: 2px solid #333;
+    background: white;
+    padding: 20px;
+    height: fit-content;
+    border-radius: 8px;
+}
+
+/* Profile Page Styling */
+.profile-content {
+    padding: 20px;
+}
+
+.profile-text {
+    margin-top: 20px;
+    line-height: 1.8;
+}
+
+/* Footer */
+footer {
+    text-align: right;
+    padding: 20px;
+    font-size: 12px;
+}
+
+/* RESPONSIVE (MOBILE) */
+@media screen and (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .nav-links {
+        flex-direction: column;
+        width: 100%;
+        margin-top: 10px;
+    }
+    .hq-container {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+    .form-container {
+        flex-direction: column;
+    }
+    .form-group {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .form-group label {
+        margin-bottom: 5px;
+    }
+    .form-group input, .form-group textarea {
+        width: 100%;
+    }
+}

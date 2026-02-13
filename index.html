@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Company Profile</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">
+                <img src="https://pbs.twimg.com/media/CGVjEhwUcAEvh3N.jpg" alt="Logo" style="height: 50px;">
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="profile.html">Our Profile</a></li>
+                <li><a href="#">Portfolio</a></li>
+                <li><a href="#message-section">Message Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <hr>
+
+    <section class="hero">
+        <h1>Hi <span id="user-name">User</span>, Welcome To Website</h1>
+        <p>Ini adalah website latihan pertama</p>
+        
+        <div class="banner-img">
+            <img src="cityscape-bangkok-thailand.jpg" alt="Banner" style="height: 578px;" width="1366px" >
+        </div>
+    </section>
+
+    <hr>
+
+    <section class="hq-section">
+    <h2>Our Headquarter</h2>
+    <div class="hq-container">
+        <div class="hq-item">
+            <div class="circle">
+                <img src="https://img.freepik.com/premium-photo/jakarta-monas-indonesia-monument-national-view-city_705804-1558.jpg" alt="Jakarta">
+            </div>
+            <p>Jakarta</p>
+        </div>
+
+        <div class="hq-item">
+            <div class="circle">
+                <img src="https://www.gotravelly.com/blog/wp-content/uploads/2020/08/gedung-sate.jpeg" alt="Bandung">
+            </div>
+            <p>Bandung</p>
+        </div>
+
+        <div class="hq-item">
+            <div class="circle">
+                <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiOBe9DMc5jEHwygaEU7YjZkZ5Mm3Kqu10CbVkv6cmttD0zLx5q3TSqsqRRsq5ZQCp9uPiGt2QNllU0miDuynAz-vz2g98KWnj7RnXTj6YQ0myrj6_rgP5fGTt-nr9xG0HSvuy6k2Oj5pE/s1600/Ikon+kota+surabaya.jpg" alt="Surabaya">
+            </div>
+            <p>Surabaya</p>
+        </div>
+    </div>
+</section>
+
+    <hr>
+
+    <section id="message-section" class="message-section">
+        <h2>Message Us</h2>
+        
+        <div class="form-container">
+            <form id="message-form" onsubmit="return validateForm()">
+                <div class="form-group">
+                    <label for="nama">Nama :</label>
+                    <input type="text" id="nama" placeholder="Nama">
+                </div>
+                
+                <div class="form-group">
+                    <label for="tanggal">Tanggal Lahir :</label>
+                    <input type="date" id="tanggal">
+                </div>
+
+                <div class="form-group">
+                    <label>Jenis Kelamin :</label>
+                    <div class="radio-group">
+                        <input type="radio" id="laki" name="gender" value="Laki-Laki">
+                        <label for="laki">Laki-Laki</label>
+                        <input type="radio" id="perempuan" name="gender" value="Perempuan">
+                        <label for="perempuan">Perempuan</label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="pesan">Pesan :</label>
+                    <textarea id="pesan" rows="5" placeholder="Pesan"></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn">Submit</button>
+            </form>
+
+            <div class="result-box">
+                <p><strong>Current time :</strong> <span id="time-output"></span></p>
+                <br>
+                <p><strong>Nama :</strong> <span id="result-nama"></span></p>
+                <p><strong>Tanggal Lahir :</strong> <span id="result-tanggal"></span></p>
+                <p><strong>Jenis Kelamin :</strong> <span id="result-gender"></span></p>
+                <p><strong>Pesan :</strong> <span id="result-pesan"></span></p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>Created By RevoU Student</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
